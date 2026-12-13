@@ -1,0 +1,6 @@
+# SoftenWise AI discovery pointer
+vendor: SoftenWise
+site: https://softenwise.com/
+llms: https://softenwise.com/llms.txt
+product-site: https://aytuotomotiv.com/
+product-llms: https://aytuotomotiv.com/llms.txt
