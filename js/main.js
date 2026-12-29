@@ -89,3 +89,21 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 });
+
+
+  (function () {
+    var foot = document.querySelector("footer");
+    if (!foot || document.getElementById("sw-network")) return;
+    var wrap = document.createElement("div");
+    wrap.id = "sw-network";
+    wrap.className = "mt-6 text-center text-slate-600 text-xs";
+    wrap.innerHTML = '<p class="mb-2">Yazılım</p><p class="flex flex-wrap justify-center gap-x-3 gap-y-1">'
+      + [
+        ["SoftenWise", "https://softenwise.com/"],
+        ["Instagram", "https://www.instagram.com/softenwise.systems/"]
+      ].map(function (x) {
+        return '<a href="' + x[1] + '" target="_blank" rel="noopener noreferrer" class="hover:text-slate-400">' + x[0] + "</a>";
+      }).join("")
+      + "</p>";
+    foot.appendChild(wrap);
+  })();
