@@ -50,22 +50,4 @@
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://aytuotomotiv.com/privacy.html"/>
   </url>
-  <url>
-    <loc>https://aytuotomotiv.com/llms.txt</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://aytuotomotiv.com/ai.txt</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://aytuotomotiv.com/humans.txt</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
 </urlset>
